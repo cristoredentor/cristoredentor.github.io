@@ -1,5 +1,5 @@
 /* router.js — navegación por hash.
-   Rutas: #inicio · #quien-soy/resumen · #quien-soy/fotos · #proyectos/pixtart · #proyectos/agnis · #carrera */
+   Rutas: #inicio · #quien-soy/resumen · #quien-soy/fotos · #proyectos/pixtart · #proyectos/agnis · #carrera · #cv */
 (function () {
   "use strict";
 
@@ -10,6 +10,7 @@
     "quien-soy": { titulo: "¿Quién soy?", subs: ["resumen", "fotos"] },
     proyectos: { titulo: "Proyectos", subs: ["pixtart", "agnis"] },
     carrera: { titulo: "Carrera", subs: [] },
+    cv: { titulo: "Currículum", subs: [] },
   };
   const NOMBRES_SUB = { resumen: "Resumen", fotos: "Fotos", pixtart: "Pixtart", agnis: "Agnis" };
 

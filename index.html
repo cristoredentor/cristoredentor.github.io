@@ -27,6 +27,7 @@
         <li><a href="#quien-soy/resumen" data-seccion="quien-soy">¿Quién soy?</a></li>
         <li><a href="#proyectos/pixtart" data-seccion="proyectos">Proyectos</a></li>
         <li><a href="#carrera" data-seccion="carrera">Carrera</a></li>
+        <li><a href="#cv" data-seccion="cv">CV</a></li>
       </ul>
     </nav>
   </header>
@@ -85,6 +86,12 @@
               <a class="menu__boton" href="#carrera">
                 <img src="assets/ui/iconos/icono-carrera.svg" alt="" width="32" height="32">
                 <span>Carrera</span>
+              </a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__boton" href="#cv">
+                <img src="assets/ui/iconos/icono-cv.svg" alt="" width="32" height="32">
+                <span>CV</span>
               </a>
             </li>
           </ul>
@@ -296,6 +303,25 @@
             <li><button type="button" class="diploma" data-lightbox="diplomas" id="diploma-datacamp-introduction-to-fastapi" data-titulo="Introduction to FastAPI" data-emisor="DataCamp" data-pdf="assets/diplomas/pdf/datacamp-introduction-to-fastapi.pdf"><span class="diploma__marco"><img src="assets/diplomas/miniaturas/datacamp-introduction-to-fastapi.jpg" data-full="assets/diplomas/img/datacamp-introduction-to-fastapi.jpg" alt="Certificado Introduction to FastAPI, DataCamp" width="560" height="324" loading="lazy" decoding="async"></span><span class="diploma__titulo">Introduction to FastAPI</span><span class="diploma__emisor">DataCamp</span></button></li>
           </ul>
         </section>
+      </div>
+    </section>
+
+    <!-- ============================== 4. CV ============================== -->
+    <section id="pantalla-cv" class="pantalla pantalla-cv" data-pantalla="cv" aria-labelledby="titulo-cv" hidden>
+      <div class="contenedor">
+        <h2 id="titulo-cv" class="titulo-pantalla" tabindex="-1">Currículum</h2>
+
+        <div class="cv__acciones" data-borrador>
+          <a class="boton-oro" href="assets/cv/cv-cristopher-gongora.png" download="CV-Cristopher-Gongora.png">Descargar CV</a>
+          <a class="boton-oro" href="assets/cv/cv-cristopher-gongora.png" target="_blank" rel="noopener">Ver en tamaño completo</a>
+        </div>
+
+        <figure class="cv__hoja">
+          <picture>
+            <source srcset="assets/cv/cv-cristopher-gongora.webp" type="image/webp">
+            <img src="assets/cv/cv-cristopher-gongora.png" alt="Currículum de Cristopher Góngora Sánchez Castellanos: proyectos personales (Picstart y Agnis), educación en el ITAM, proyectos adicionales e investigación, habilidades e idiomas" width="1545" height="1999" loading="lazy" decoding="async">
+          </picture>
+        </figure>
       </div>
     </section>
   </main>

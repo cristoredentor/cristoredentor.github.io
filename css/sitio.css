@@ -232,6 +232,12 @@ button { font: inherit; color: inherit; }
   background: url("../assets/ui/cursor-menu.svg") center / contain no-repeat; image-rendering: pixelated;
 }
 
+/* Cuatro botones en fila: en escritorios angostos se compactan para no desbordar */
+@media (min-width: 1000px) and (max-width: 1279px) {
+  .menu__lista { gap: var(--e-3); }
+  .menu__boton { width: 224px; height: 64px; padding-inline: var(--e-4); font-size: var(--t-m); }
+}
+
 @media (max-width: 999px) {
   .inicio__rejilla { padding: 0; grid-template-rows: auto 1fr; }
   .inicio__escenario { position: relative; min-height: max(58svh, 340px); padding: var(--e-4) var(--e-4) var(--e-3); }
@@ -530,6 +536,25 @@ button { font: inherit; color: inherit; }
 .pantalla-404 h1 { font-size: var(--t-xl); color: var(--c-oro-claro); letter-spacing: .08em; }
 
 /* =====================================================================
+   4. CV — la hoja del currículum en un marco dorado
+   ===================================================================== */
+.pantalla-cv { background: linear-gradient(to bottom, var(--c-noche), var(--c-pizarra) 50%); }
+.cv__acciones { display: flex; flex-wrap: wrap; gap: var(--e-4); margin: var(--e-6) 0; }
+.cv__hoja {
+  margin: 0 auto; max-width: 900px;
+  border: 16px solid transparent;
+  border-image: url("../assets/ui/marco-cuadro-9slice.svg") 33.334% fill / 16px;
+  image-rendering: pixelated;
+  box-shadow: 0 12px 0 -4px color-mix(in srgb, var(--c-noche) 60%, transparent);
+}
+/* El CV es un documento, no pixel-art: se escala suave para que el texto se lea bien */
+.cv__hoja img { display: block; width: 100%; height: auto; image-rendering: auto; background: var(--c-placa); }
+@media (max-width: 600px) {
+  .cv__acciones .boton-oro { flex: 1 1 100%; }
+  .cv__hoja { border-width: 8px; border-image-width: 8px; }
+}
+
+/* =====================================================================
    Movimiento reducido: sin animaciones ni transiciones
    ===================================================================== */
 @media (prefers-reduced-motion: reduce) {
@@ -547,4 +572,8 @@ button { font: inherit; color: inherit; }
   .barra .inicio-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .barra__nav a { padding: var(--e-2) 6px; font-size: var(--t-s); }
   .barra__nav ul { flex-wrap: nowrap; gap: 0; }
+  .barra__nav a { white-space: nowrap; }
+}
+@media (max-width: 400px) {
+  .barra__nav a { padding-inline: 4px; font-size: var(--t-xs); }
 }
