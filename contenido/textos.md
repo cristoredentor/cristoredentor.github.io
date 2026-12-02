@@ -15,6 +15,7 @@
   1. **¿Quién soy?** → submenú: **Resumen** · **Fotos**
   2. **Proyectos**
   3. **Carrera**
+  4. **CV**
 - Pista de controles ✏️ (pequeña, abajo): *Usa ↑ ↓ y Enter, o haz clic*
 
 ---
@@ -138,3 +139,17 @@ como un cofre/estandarte que se abre.
 > puede recortarlas (sin tocar el contenido del certificado) antes de publicar.
 > La carta de la Beca Baillères tiene **la clave única censurada** en la imagen y su PDF se quitó a
 > propósito de `assets/diplomas/pdf/` (el original sigue en la carpeta `diplomas/` del autor).
+
+---
+
+## 4. CV (`#cv`)
+
+El currículum se muestra como imagen (`assets/cv/cv-cristopher-gongora.png`, con copia `.webp`
+más ligera para la vista) dentro de un marco dorado, con botones para descargarlo o abrirlo completo.
+
+- Título de la pantalla ✏️: **Currículum** (en la barra superior y el menú: **CV**)
+- Botones ✏️: *Descargar CV* · *Ver en tamaño completo*
+- `alt` de la imagen: *Currículum de Cristopher Góngora Sánchez Castellanos: proyectos personales
+  (Picstart y Agnis), educación en el ITAM, proyectos adicionales e investigación, habilidades e idiomas*
+
+> El CV incluye teléfono, correo y LinkedIn: el autor lo subió para publicarlo tal cual.

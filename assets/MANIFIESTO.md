@@ -48,7 +48,7 @@ piel en tono cálido apagado, sonriente.
 | `marco-cuadro-9slice.svg` | 24×24 | Marco dorado de fotos/diplomas (slice 8) |
 | `flecha-dorada-derecha.svg`, `-izquierda.svg` | 16×16 | Carrusel de proyectos |
 | `cursor-menu.svg` | 6×7 | Indicador ▶ de opción activa |
-| `iconos/icono-quien-soy.svg`, `icono-proyectos.svg`, `icono-carrera.svg` | 16×16 | Íconos de los botones del menú |
+| `iconos/icono-quien-soy.svg`, `icono-proyectos.svg`, `icono-carrera.svg`, `icono-cv.svg` | 16×16 | Íconos de los botones del menú |
 | `chest-normal.svg`, `chest-legendary.svg` | 32×32 | Cofres originales de Pixtart (no se editan) |
 | `chest-normal-hoja.svg`, `chest-legendary-hoja.svg` | 128×32 | Hoja de 4 frames para la animación de apertura (cerrado, entreabierto, medio, abierto) (Nuevo, `cofres_partidos()`) |
 
@@ -56,6 +56,10 @@ piel en tono cálido apagado, sonriente.
 `miniaturas/`: copias de 640 px máx. para la galería; el original se abre en la vista ampliada.
 `foto-1-alpaca.jpg`, `foto-2-estadio.jpg`, `foto-3-machu-picchu.jpg`,
 `foto-4-montana-de-colores.jpg`, `foto-5-laguna.jpg` (extraídas del PDF del prompt, máx. 1280 px).
+
+## CV — `cv/`
+`cv-cristopher-gongora.png` (1545×1999, original del autor, se descarga y se abre completo) y
+`cv-cristopher-gongora.webp` (misma resolución, ~200 KB, la que se muestra en `#cv`).
 
 ## Diplomas — `diplomas/`
 - `img/*.jpg` (16, máx. 1400 px). El PDF de ITAM traía 4 diplomas juntos: se separaron en

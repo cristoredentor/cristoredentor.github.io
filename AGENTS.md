@@ -27,6 +27,7 @@ El kit de arranque (arte, textos, tokens e instrucciones) vive en la raíz del r
 | `assets/fondos/` | Fondos por pantalla (inicio en 7 capas, museo, aula Pixtart, nivel final) |
 | `assets/ui/` | Botones dorados, flechas, cursor, placa de museo, marco de cuadro, íconos |
 | `assets/fotos/` | 5 fotos del autor para "¿Quién soy? → Fotos" |
+| `assets/cv/` | CV del autor (PNG para descargar, WebP para mostrar) en `#cv` |
 | `assets/diplomas/` | 16 diplomas en JPG (`img/`) y PDF para descarga (`pdf/`) |
 | `assets/personajes/juego*/`, `assets/nivel-final/`, `assets/tiles/` | Arte original de Pixtart reutilizable |
 | `assets/referencia/` | Guía de estilo y docs de Pixtart, muestra de color del prompt |
@@ -48,7 +49,7 @@ El kit de arranque (arte, textos, tokens e instrucciones) vive en la raíz del r
 └── 404.html              # "Game over" con botón dorado para volver al inicio
 ```
 Rutas (hash): `#inicio` · `#quien-soy/resumen` · `#quien-soy/fotos` · `#proyectos/pixtart` ·
-`#proyectos/agnis` · `#carrera`. HTML, CSS y JS sin frameworks ni bundler.
+`#proyectos/agnis` · `#carrera` · `#cv`. HTML, CSS y JS sin frameworks ni bundler.
 
 ---
 
